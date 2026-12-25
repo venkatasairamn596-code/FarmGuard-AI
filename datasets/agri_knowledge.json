@@ -1,0 +1,83 @@
+[
+  {
+    "id": "icar_tomato_blight_01",
+    "title": "Management of Early and Late Blight in Tomato",
+    "organization": "ICAR - Indian Institute of Horticultural Research (IIHR)",
+    "category": "Crop Protection",
+    "crops": ["Tomato", "Potato"],
+    "source_reference": "ICAR Package of Practices for Vegetable Crops",
+    "content": "Early blight caused by Alternaria solani produces dark brown spots with concentric rings on older lower leaves. Late blight caused by Phytophthora infestans develops rapidly during cool, humid weather (>80% relative humidity) with water-soaked lesions and white mycelial growth on leaf undersides. Preventive practices include using disease-free seed, 2 to 3 year crop rotation with non-solanaceous crops, wider plant spacing for canopy aeration, avoiding overhead sprinkler irrigation, and removing infected lower leaves early."
+  },
+  {
+    "id": "icar_pepper_bacterial_02",
+    "title": "Bacterial Leaf Spot Management in Chilli and Bell Pepper",
+    "organization": "ICAR - Directorate of Plant Protection",
+    "category": "Crop Protection",
+    "crops": ["Pepper", "Chilli"],
+    "source_reference": "ICAR Integrated Pest Management (IPM) Guidelines",
+    "content": "Bacterial spot (Xanthomonas campestris pv. vesicatoria) causes small water-soaked lesions that turn dark brown or black with yellow halos, leading to defoliation and sunscald on fruits. Rain splash and high humidity spread the bacteria rapidly. Growers should use certified pathogen-free seeds, avoid working in fields when foliage is wet, sanitize pruning tools, and rotate fields out of solanaceous crops for at least two seasons."
+  },
+  {
+    "id": "icar_paddy_diseases_07",
+    "title": "Management of Rice Blast and Bacterial Leaf Blight in Paddy",
+    "organization": "ICAR - National Rice Research Institute (NRRI)",
+    "category": "Crop Protection",
+    "crops": ["Rice", "Paddy"],
+    "source_reference": "ICAR-NRRI Rice Disease Management Advisory",
+    "content": "Rice blast (Magnaporthe oryzae) produces spindle-shaped lesions with gray centers and brown margins on leaves and neck nodes, favored by high humidity (>85%), heavy dew, and excessive nitrogen. Bacterial leaf blight (Xanthomonas oryzae pv. oryzae) causes water-soaked yellow stripes along leaf margins that dry to straw-colored lesions. Management includes avoiding excess nitrogen top-dressing, draining standing water briefly during severe blight outbreaks, planting resistant varieties, and using clean seed."
+  },
+  {
+    "id": "icar_wheat_rust_08",
+    "title": "Yellow (Stripe) Rust and Heat Stress Management in Wheat",
+    "organization": "ICAR - Indian Institute of Wheat and Barley Research (IIWBR)",
+    "category": "Crop Protection",
+    "crops": ["Wheat"],
+    "source_reference": "ICAR-IIWBR Wheat Crop Protection & Advisory",
+    "content": "Yellow or stripe rust (Puccinia striiformis) appears as bright yellow pustules arranged in linear stripes along wheat leaves during cool, moist winter weather in northern India. Farmers should grow rust-resistant cultivars, monitor fields regularly from January onward, and avoid late sowing. During grain filling, terminal heat stress (>34°C) can be mitigated by timely light irrigation and maintaining adequate potassium nutrition."
+  },
+  {
+    "id": "moa_soil_health_03",
+    "title": "Soil Health Card & Balanced NPK Nutrient Management",
+    "organization": "Ministry of Agriculture & Farmers Welfare, Govt. of India",
+    "category": "Soil Health",
+    "crops": ["Tomato", "Potato", "Pepper", "Wheat", "Rice"],
+    "source_reference": "Soil Health Card Scheme Technical Manual",
+    "content": "Balanced fertilization based on soil testing prevents nutrient lockup, groundwater nitrate leaching, and excessive vegetative susceptibility to pests. Nitrogen promotes vegetative growth; phosphorus supports root establishment and flowering; potassium improves water regulation, disease resistance, and fruit quality. Acidic soils (pH below 5.5) reduce phosphorus and molybdenum availability and may require agricultural lime based on soil test buffer pH, whereas alkaline soils (pH above 8.0) often benefit from organic compost and gypsum."
+  },
+  {
+    "id": "fao_fertilizer_4r_09",
+    "title": "Split Fertilizer Application and 4R Nutrient Stewardship",
+    "organization": "Food and Agriculture Organization (FAO)",
+    "category": "Soil & Fertilizer Management",
+    "crops": ["Tomato", "Potato", "Pepper", "Wheat", "Rice"],
+    "source_reference": "FAO Fertilizer & Plant Nutrition Bulletin",
+    "content": "Applying the right nutrient source at the right rate, right time, and right place maximizes crop uptake and minimizes runoff. Basal phosphorus and potassium should be placed near the root zone at planting, while nitrogen should be split across active growth stages (vegetative, flowering/tillering) rather than applied in a single heavy dose. Combine inorganic fertilizers with farmyard manure or compost to sustain soil organic carbon."
+  },
+  {
+    "id": "fao_climate_irrigation_04",
+    "title": "Climate-Resilient Irrigation and Moisture Stress Mitigation",
+    "organization": "Food and Agriculture Organization (FAO)",
+    "category": "Climate & Irrigation",
+    "crops": ["Tomato", "Potato", "Pepper", "Wheat", "Rice"],
+    "source_reference": "FAO Climate-Smart Agriculture Sourcebook",
+    "content": "Climate variability increases heat waves, erratic rainfall, and dry spells. Drip irrigation combined with organic mulching reduces soil evaporation by 25 to 40 percent and keeps foliage dry, lowering foliar fungal disease pressure. During heat stress (>38°C), irrigating in the early morning or late evening minimizes thermal shock and evaporation losses. During heavy rainfall events, functional field drainage channels are critical to prevent root hypoxia and Phytophthora root rot."
+  },
+  {
+    "id": "upcar_up_crops_05",
+    "title": "Kharif & Rabi Crop Resilience Advisory for Uttar Pradesh",
+    "organization": "Uttar Pradesh Council of Agricultural Research (UPCAR)",
+    "category": "Regional Agronomy",
+    "crops": ["Potato", "Tomato", "Wheat", "Rice"],
+    "source_reference": "UPCAR Agro-Climatic Zone Advisory Bulletin",
+    "content": "In the Indo-Gangetic plains of Uttar Pradesh, high winter fog and relative humidity (>85%) between December and February create severe late blight risk in potato and tomato. Farmers should monitor local weather forecasts weekly, avoid excessive nitrogen top-dressing during cloudy humid spells, ensure ridge-and-furrow drainage, and consult the nearest Krishi Vigyan Kendra (KVK) before applying chemical fungicides."
+  },
+  {
+    "id": "fao_ipm_scouting_06",
+    "title": "Integrated Pest Management (IPM) Field Scouting Principles",
+    "organization": "Food and Agriculture Organization (FAO)",
+    "category": "Crop Protection",
+    "crops": ["Tomato", "Potato", "Pepper", "Wheat", "Rice"],
+    "source_reference": "FAO Guidelines for Integrated Pest Management",
+    "content": "Effective IPM relies on weekly field scouting of 10 to 20 representative plants per plot, inspecting both upper and lower leaf surfaces. Biological control agents, resistant cultivars, sanitation of crop residues, and trap crops form the first line of defense. Chemical interventions should be considered only when pest or disease incidence exceeds economic threshold levels and weather conditions favor rapid spread."
+  }
+]

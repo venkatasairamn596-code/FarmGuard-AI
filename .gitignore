@@ -1,0 +1,29 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python & Test Caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Local Databases, Logs, Indices & Large Model Weights
+*.db
+*.sqlite3
+logs/
+rag/faiss_index/
+models/weights/*.keras
+models/weights/*.h5
+.keras_cache/
+datasets/plantvillage_test_sample/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,25 @@
+# Core UI & Visualization
+streamlit>=1.38.0
+plotly>=5.24.0
+python-dotenv>=1.0.1
+requests>=2.32.0
+
+# Computer Vision & Machine Learning
+tensorflow>=2.17.0
+opencv-python>=4.10.0
+pillow>=10.4.0
+numpy>=1.26.4
+pandas>=2.2.2
+scikit-learn>=1.5.0
+
+# Agentic AI & RAG
+langgraph>=0.2.0
+langchain-core>=0.3.0
+faiss-cpu>=1.8.0
+
+# Multilingual Voice & Translation Fallback
+gTTS>=2.5.0
+deep-translator>=1.11.4
+
+# Testing
+pytest>=8.0.0
